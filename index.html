@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <title>fixkas - welcome</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    ::selection {
+      background-color: #ff440079;
+      color: #d1d1d1;
+    }
+
+
+    body {
+      background-color: #131313;
+      color: #d1d1d6;
+      min-height: 100svh;
+      font-family: "Geist Mono", monospace;
+      font-optical-sizing: auto;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .page {
+      max-width: 768px;
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      margin-inline: auto;
+      padding-bottom: 22px;
+    }
+
+    .site-header {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .avatar {
+      display: block;
+      width: 200px;
+      height: 200px;
+    }
+
+    .site-title {
+      margin-top: 12px;
+      font-size: 1.7rem;
+      line-height: 1.2;
+    }
+
+    .site-title__accent {
+      color: orangered;
+    }
+
+    .site-tagline {
+      margin-top: 6px;
+      font-size: 0.95rem;
+      opacity: 0.8;
+      line-height: 1.5;
+    }
+
+    .social-links {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+      padding-inline: 1rem;
+      list-style: none;
+    }
+
+    .social-links__item {
+      font-size: 13px;
+      text-align: center;
+    }
+
+    .social-links__separator {
+      color: #ffffff;
+      opacity: 1;
+      font-size: 13px;
+      flex-shrink: 0;
+    }
+
+    .divider {
+      width: 100%;
+      margin-block: 16px;
+      border: 0;
+      border-top: 1px solid #2e2e2e;
+      align-self: stretch;
+    }
+
+    .site-main {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding-inline: 1rem;
+    }
+
+    .section-title {
+      margin-bottom: 12px;
+      font-size: 1rem;
+      text-align: center;
+    }
+
+    .works-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 1rem;
+      list-style: none;
+    }
+
+    .works-list__item {
+      font-size: 16px;
+      text-align: center;
+    }
+
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 0.75rem;
+      list-style: none;
+    }
+
+    .skills-list__item {
+      font-size: 16px;
+      text-align: center;
+    }
+
+    .skills-list__item--skill {
+      opacity: 0.7;
+      cursor: default;
+    }
+
+    .skills-list__item--skill:hover {
+      opacity: 1;
+    }
+
+    .skills-list__item--separator {
+      color: #ffffff;
+      opacity: 1;
+    }
+
+    .link {
+      color: #35a1ffdd;
+      text-align: center;
+    }
+
+    .link:hover {
+      color: orangered;
+    }
+
+    .link:active {
+      color: white;
+    }
+
+    .site-footer {
+      padding-inline: 1rem;
+      text-align: center;
+      font-size: 13px;
+      line-height: 1.5;
+      opacity: 0.5;
+    }
+  </style>
+</head>
+
+<body>
+  <section class="page">
+    <header class="site-header">
+      <img class="avatar" src="./me.png" alt="Portrait of fixkas" width="200" height="200">
+      <h1 class="site-title">
+        <span class="site-title__accent">&amp;fixkas</span> front-end eng
+      </h1>
+      <p class="site-tagline">writing code, breaking things, and learning how computers actually work.</p>
+    </header>
+
+    <ul class="social-links" aria-label="Social links">
+      <li class="social-links__item">
+        <a class="link" target="_blank" rel="noopener noreferrer" href="https://github.com/fixkas">GitHub</a>
+      </li>
+      <li class="social-links__separator" aria-hidden="true">|</li>
+      <li class="social-links__item">
+        <a class="link" target="_blank" rel="noopener noreferrer" href="https://t.me/fixkas">Telegram</a>
+      </li>
+      <li class="social-links__separator" aria-hidden="true">|</li>
+      <li class="social-links__item">
+        <a class="link" href="mailto:ksldjfjs">Mail</a>
+      </li>
+      <li class="social-links__separator" aria-hidden="true">|</li>
+      <li class="social-links__item">
+        <a class="link" target="_blank" rel="noopener noreferrer"
+          href="https://www.linkedin.com/in/kasra-m-hosseini/">Linkedin</a>
+      </li>
+    </ul>
+
+    <hr class="divider">
+
+    <main class="site-main">
+      <h2 class="section-title">[works]</h2>
+      <ul class="works-list">
+        <li class="works-list__item">
+          <a class="link" target="_blank" rel="noopener noreferrer" href="https://cdin-editor.github.io/">cdin - the
+            text editor</a>
+        </li>
+        <li class="works-list__item">
+          <a class="link" target="_blank" rel="noopener noreferrer" href="https://twit-drab.vercel.app/">twit - the
+            clone of twitter(X)</a>
+        </li>
+        <li class="works-list__item">
+          <a class="link" target="_blank" rel="noopener noreferrer"
+            href="https://tech-landing-page-blue.vercel.app/">tech book club landing page</a>
+        </li>
+        <li class="works-list__item">
+          <a class="link" target="_blank" rel="noopener noreferrer" href="https://fixkas.vercel.app/">bloated
+            portfolio</a>
+        </li>
+        <li class="works-list__item">
+          <a class="link" target="_blank" rel="noopener noreferrer" href="https://mohosseinimarket.vercel.app/">online
+            supermarket</a>
+        </li>
+      </ul>
+
+      <hr class="divider">
+
+      <h2 class="section-title">[skills]</h2>
+      <ul class="skills-list">
+        <li class="skills-list__item skills-list__item--skill">html &amp; css</li>
+        <li class="skills-list__item skills-list__item--skill">typescript</li>
+        <li class="skills-list__item skills-list__item--skill">javascript</li>
+        <li class="skills-list__item skills-list__item--separator" aria-hidden="true">|</li>
+        <li class="skills-list__item skills-list__item--skill">reactjs</li>
+        <li class="skills-list__item skills-list__item--skill">nextjs</li>
+        <li class="skills-list__item skills-list__item--separator" aria-hidden="true">|</li>
+        <li class="skills-list__item skills-list__item--skill">tailwindcss</li>
+        <li class="skills-list__item skills-list__item--skill">shadcn/ui</li>
+        <li class="skills-list__item skills-list__item--skill">motion</li>
+        <li class="skills-list__item skills-list__item--separator" aria-hidden="true">|</li>
+        <li class="skills-list__item skills-list__item--skill">zustand</li>
+        <li class="skills-list__item skills-list__item--skill">zod</li>
+        <li class="skills-list__item skills-list__item--skill">react hook form</li>
+        <li class="skills-list__item skills-list__item--separator" aria-hidden="true">|</li>
+        <li class="skills-list__item skills-list__item--skill">vitest</li>
+        <li class="skills-list__item skills-list__item--skill">jsdom</li>
+        <li class="skills-list__item skills-list__item--separator" aria-hidden="true">|</li>
+        <li class="skills-list__item skills-list__item--skill">linux</li>
+        <li class="skills-list__item skills-list__item--skill">git</li>
+        <li class="skills-list__item skills-list__item--skill">vercel</li>
+      </ul>
+    </main>
+
+    <hr class="divider">
+
+    <footer class="site-footer">
+      You think this is ugly as a front-end dev? Wait until you see my bedroom.
+    </footer>
+  </section>
+</body>
+
+</html>
