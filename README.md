@@ -1,0 +1,2 @@
+# pure
+html only
